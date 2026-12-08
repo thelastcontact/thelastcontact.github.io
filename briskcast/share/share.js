@@ -20,7 +20,7 @@
     const start = q.has('start') ? Number(q.get('start')) : null, end = q.has('end') ? Number(q.get('end')) : null;
     if ([start,end].some(x => x !== null && (!Number.isFinite(x) || x < 0 || x >= 2147483647))) return null;
     if (kind === 'clip' ? start === null || end === null || end <= start : start !== null || end !== null) return null;
-    const custom = new URL('briskcast://' + kind); custom.hash = q.toString();
+    const custom = new URL('briskcast://' + kind); custom.hash = q.toString().replace(/\+/g, '%20');
     let source = null;
     for (const raw of [q.get('web'), q.get('apple')]) {
       const safe = web(raw); if (!safe) continue;
