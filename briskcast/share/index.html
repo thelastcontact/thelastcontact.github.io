@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; media-src https: http:; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="apple-itunes-app" content="app-id=6830345674">
+<meta name="description" content="Otevřete sdílený pořad, epizodu nebo úsek v BriskCastu. Open a shared podcast, episode or clip in BriskCast.">
+<title>BriskCast — sdílený obsah / shared content</title>
+<style>
+:root{color-scheme:dark;font:17px/1.6 system-ui,sans-serif;background:#080e1a;color:#eef3ff}body{max-width:680px;margin:auto;padding:40px 24px}header{font-weight:800;font-size:30px}header span{color:#279dff}h1{font-size:clamp(24px,5vw,36px);line-height:1.2;overflow-wrap:anywhere}#show,#range,footer{color:#a7b5ca}nav{display:grid;gap:12px;margin:28px 0}a.button{display:block;color:white;text-decoration:none;padding:14px 18px;border:1px solid #53637a;border-radius:14px;text-align:center}#open{background:#087ed7;border-color:#087ed7;font-weight:650}audio{width:100%;margin:12px 0}button{background:none;color:#b9daff;border:0;text-decoration:underline;font:inherit;cursor:pointer}footer{margin-top:42px;font-size:14px}[hidden]{display:none!important}
+</style><script src="share.js" defer></script></head>
+<body><header>brisk<span>cast</span></header><p id="kind"></p><h1 id="title"></h1><p id="show"></p><p id="range" hidden></p>
+<p id="status" role="status"></p><nav><a class="button" id="open" hidden></a><a class="button" id="source" hidden rel="noopener noreferrer"></a><a class="button" id="install" href="https://apps.apple.com/app/id6830345674"></a></nav>
+<section id="listen" hidden><button id="listenLabel" type="button"></button><audio id="audio" controls preload="none"></audio></section>
+<p id="installNote"></p><button id="language" type="button"></button><footer><a href="https://thelastcontact.github.io/worktime-privacy/briskcast/" id="support"></a></footer></body></html>
